@@ -1,0 +1,14 @@
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/bin/Debug/net10.0/Task2
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/bin/Debug/net10.0/Task2.deps.json
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/bin/Debug/net10.0/Task2.runtimeconfig.json
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/bin/Debug/net10.0/Task2.dll
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/bin/Debug/net10.0/Task2.pdb
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/Task2.GeneratedMSBuildEditorConfig.editorconfig
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/Task2.AssemblyInfoInputs.cache
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/Task2.AssemblyInfo.cs
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/Task2.csproj.CoreCompileInputs.cache
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/Task2.dll
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/refint/Task2.dll
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/Task2.pdb
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/Task2.genruntimeconfig.cache
+/home/saleh/Desktop/Learning/C#/lesson3/task/Task2/obj/Debug/net10.0/ref/Task2.dll
